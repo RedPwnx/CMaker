@@ -1,5 +1,5 @@
 # CMaker
-CMaker is Payload downloader with GUI for security research and testing.
+CMaker is a Payload downloader with GUI for security research and testing.
 <img width="1484" height="619" alt="image" src="https://github.com/user-attachments/assets/7237082b-75a5-4277-b69b-ab876a89c20a" />
 
 # ⚠ Ethical Warning
