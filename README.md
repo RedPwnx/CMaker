@@ -2,7 +2,7 @@
 CMaker is a Payload downloader with GUI for security research and testing.
 <img width="1484" height="619" alt="image" src="https://github.com/user-attachments/assets/7237082b-75a5-4277-b69b-ab876a89c20a" />
 
-# ⚠ Ethical Warning
+# ⚠ Warning
 This tool is for educational and authorized penetration testing purposes only. Misuse is strictly prohibited.
 
 # ✨ Features
